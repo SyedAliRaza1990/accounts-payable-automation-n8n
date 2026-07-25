@@ -2,10 +2,17 @@
 
 An end-to-end Accounts Payable automation workflow that reads multi-invoice PDF batches, extracts structured invoice data using AI, and logs everything into Google Sheets — with zero manual data entry.
 
-![n8n](https://img.shields.io/badge/n8n-workflow-EA4B71?style=flat&logo=n8n&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google%20Gemini-AI-4285F4?style=flat&logo=google&logoColor=white)
-![Google Sheets](https://img.shields.io/badge/Google%20Sheets-integration-0F9D58?style=flat&logo=googlesheets&logoColor=white)
-![License](https://img.shields.io/badge/license-MIT-blue.svg)
+![n8n](https://img.shields.io/badge/n8n-workflow-EA4B71?style=for-the-badge&logo=n8n&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-AI-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
+![Google Sheets](https://img.shields.io/badge/Google%20Sheets-integration-0F9D58?style=for-the-badge&logo=googlesheets&logoColor=white)
+![Google Drive](https://img.shields.io/badge/Google%20Drive-storage-FBBC05?style=for-the-badge&logo=googledrive&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-parsing-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![PDF.co](https://img.shields.io/badge/PDF.co-API-D83B01?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)
+
+![Status](https://img.shields.io/badge/status-active-success?style=flat-square)
+![Maintenance](https://img.shields.io/badge/maintained-yes-brightgreen?style=flat-square)
+![Automation](https://img.shields.io/badge/type-workflow%20automation-blue?style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-blue?style=flat-square)
 
 ---
 
@@ -129,10 +136,10 @@ This is part of a broader Finance Automation portfolio, which also includes:
 ## Contact
 
 **Syed Ali Raza**
-Accountant | Data Scientist | Financial & Business Intelligence Specialist
+Accountant | Data Scientist | Finance & Business Intelligence Specialist
 
-- LinkedIn: [linkedin.com/in/syed-ali-raza1990](https://www.linkedin.com/in/syed-ali-raza1990/)
-- Email: Alisherazi51215@Yahoo.Com
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-ali-raza1990/)
+[![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Alisherazi51215@Yahoo.Com)
 
 ## License
 
