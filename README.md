@@ -136,7 +136,7 @@ This is part of a broader Finance Automation portfolio, which also includes:
 ## Contact
 
 **Syed Ali Raza**
-Accountant | Data Scientist | Finance & Business Intelligence Specialist
+Finance & Accounts Professional | MBA Finance | CMA USA Aspirant | 10+ Yrs | Finance Automation (AI & n8n) | US, UK & Pakistan Taxation | US GAAP & IFRS | FP&A | Financial Reporting | Business Analytics | Open to Remote Roles
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/syed-ali-raza1990/)
 [![Email](https://img.shields.io/badge/Email-Contact%20Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:Alisherazi51215@Yahoo.Com)
