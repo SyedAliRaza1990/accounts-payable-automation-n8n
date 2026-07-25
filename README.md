@@ -53,33 +53,7 @@ This workflow automatically:
 
 ## Workflow Architecture
 
-```
-Manual Trigger
-      ↓
-Google Drive — Download multi-invoice PDF
-      ↓
-HTTP Request — Upload file to PDF.co
-      ↓
-HTTP Request — Split PDF into individual pages
-      ↓
-Split Out — Convert URL array into individual items
-      ↓
-Limit — Cap processing to N invoices (demo/testing control)
-      ↓
-Loop Over Items ⟲
-      ↓
-   HTTP Request — Download individual invoice PDF
-      ↓
-   Extract From File — Extract raw text from PDF
-      ↓
-   Google Gemini (Message a Model) — Extract structured invoice fields
-      ↓
-   Code (JavaScript) — Parse AI response into clean JSON
-      ↓
-   Google Sheets — Append row
-      ↓
-   (loop back to next invoice)
-```
+![Workflow Architecture](./workflow-architecture.svg)
 
 ## Technologies Used
 
